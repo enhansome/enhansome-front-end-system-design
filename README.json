@@ -65,7 +65,7 @@
                     "open_issues": 19,
                     "owner": "leandromoreira",
                     "repo": "digital_video_introduction",
-                    "stars": 16420,
+                    "stars": 16421,
                     "topics": [
                       "adaptive-streaming",
                       "arithmetic-coding",
@@ -111,10 +111,10 @@
                     "language": "JavaScript",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T14:05:05Z",
-                    "open_issues": 53,
+                    "open_issues": 55,
                     "owner": "shaka-project",
                     "repo": "shaka-player",
-                    "stars": 8290,
+                    "stars": 8291,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:54:13.415Z"
@@ -145,11 +145,11 @@
                     "id": 1529160,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T13:08:19Z",
-                    "open_issues": 12,
+                    "last_commit": "2026-11-28T16:10:47Z",
+                    "open_issues": 10,
                     "owner": "ether",
                     "repo": "etherpad",
-                    "stars": 18640,
+                    "stars": 18639,
                     "topics": [
                       "collaboration",
                       "collaborative",
@@ -191,7 +191,7 @@
                         "open_issues": 173,
                         "owner": "share",
                         "repo": "sharedb",
-                        "stars": 6566,
+                        "stars": 6567,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:54:13.415Z"
@@ -316,7 +316,7 @@
                     "open_issues": 227,
                     "owner": "automerge",
                     "repo": "automerge",
-                    "stars": 6762,
+                    "stars": 6765,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:54:13.415Z"
@@ -347,11 +347,11 @@
                     "id": 231283452,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T09:35:06Z",
-                    "open_issues": 3629,
+                    "last_commit": "2026-11-28T21:41:28Z",
+                    "open_issues": 3631,
                     "owner": "excalidraw",
                     "repo": "excalidraw",
-                    "stars": 136447,
+                    "stars": 136488,
                     "topics": [
                       "canvas",
                       "collaboration",
@@ -376,11 +376,11 @@
                     "id": 26066727,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T13:27:54Z",
-                    "open_issues": 2001,
+                    "last_commit": "2026-11-29T10:08:56Z",
+                    "open_issues": 2010,
                     "owner": "mermaid-js",
                     "repo": "mermaid",
-                    "stars": 91298,
+                    "stars": 91307,
                     "topics": [
                       "diagrams",
                       "diagrams-as-code",
@@ -406,11 +406,11 @@
                     "id": 48769241,
                     "language": "Clojure",
                     "license": "MPL-2.0",
-                    "last_commit": "2026-11-28T10:30:48Z",
-                    "open_issues": 937,
+                    "last_commit": "2026-11-29T12:53:04Z",
+                    "open_issues": 938,
                     "owner": "penpot",
                     "repo": "penpot",
-                    "stars": 62860,
+                    "stars": 62886,
                     "topics": [
                       "clojure",
                       "clojurescript",
@@ -435,11 +435,11 @@
                     "id": 365739812,
                     "language": "TypeScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T21:05:15Z",
+                    "last_commit": "2026-11-29T11:40:35Z",
                     "open_issues": 632,
                     "owner": "tldraw",
                     "repo": "tldraw",
-                    "stars": 51643,
+                    "stars": 51657,
                     "topics": [
                       "canvas",
                       "collaboration",
@@ -473,7 +473,7 @@
                     "open_issues": 136,
                     "owner": "xyflow",
                     "repo": "xyflow",
-                    "stars": 39199,
+                    "stars": 39205,
                     "topics": [
                       "flowchart",
                       "graph",
@@ -508,7 +508,7 @@
                     "open_issues": 29,
                     "owner": "jgraph",
                     "repo": "drawio",
-                    "stars": 9631,
+                    "stars": 9640,
                     "topics": [
                       "diagram",
                       "javascript",
@@ -533,7 +533,7 @@
                     "open_issues": 320,
                     "owner": "projectstorm",
                     "repo": "react-diagrams",
-                    "stars": 9442,
+                    "stars": 9443,
                     "topics": [
                       "beta",
                       "canvas",
@@ -570,7 +570,7 @@
                     "open_issues": 73,
                     "owner": "clientIO",
                     "repo": "joint",
-                    "stars": 5402,
+                    "stars": 5403,
                     "topics": [
                       "charts",
                       "diagramming",
@@ -627,7 +627,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:31:32.854Z",
+    "last_updated": "2026-11-29T13:43:40.771Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated front end system design resources for interviews and learning",
@@ -639,7 +639,7 @@
       "open_issues": 1,
       "owner": "greatfrontend",
       "repo": "awesome-front-end-system-design",
-      "stars": 8650,
+      "stars": 8651,
       "topics": [
         "front-end",
         "front-end-system-design",
